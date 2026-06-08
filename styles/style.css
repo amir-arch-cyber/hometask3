@@ -544,3 +544,69 @@ body{
     width: 600px;
     height: 260px;
 }
+.footer{
+    background: #111;
+    padding: 50px 0;
+}
+
+.footer-box{
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-logo{
+    width: 220px;
+}
+
+.footer-logo img{
+    width: 140px;
+    height: 40px;
+    margin-bottom: 20px;
+}
+
+.footer-links{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.footer-links a{
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+}
+
+.footer-logo p{
+    color: #bdbdbd;
+    font-size: 11px;
+    line-height: 18px;
+}
+
+.footer-col{
+    width: 140px;
+}
+
+.footer-col h3{
+    color: white;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.footer-col a{
+    display: block;
+    color: #bdbdbd;
+    text-decoration: none;
+    font-size: 12px;
+    line-height: 28px;
+}
+
+.social{
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.social img{
+    width: 18px;
+    height: 18px;
+}
