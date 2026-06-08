@@ -474,3 +474,73 @@ body{
     color: #111;
     font-size: 12px;
 }
+.supplier{
+    background: #232323;
+    padding: 55px 0;
+}
+
+.supplier-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.supplier-left{
+    width: 380px;
+}
+
+.supplier-left h2{
+    color: white;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.supplier-left p{
+    color: white;
+    font-size: 14px;
+    line-height: 22px;
+    margin-bottom: 35px;
+}
+
+.supplier-form{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.supplier-form input{
+    width: 183px;
+    height: 36px;
+    background: transparent;
+    border: 1px solid #666;
+    color: white;
+    padding-left: 10px;
+}
+
+.supplier-form button{
+    width: 378px;
+    height: 40px;
+    border: none;
+    background: #ff7417;
+    color: white;
+    font-size: 14px;
+    border-radius: 3px;
+}
+
+.check{
+    color: #9a9a9a;
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.check input{
+    width: 12px;
+    height: 12px;
+}
+
+.supplier-right img{
+    width: 600px;
+    height: 260px;
+}
