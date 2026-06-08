@@ -355,3 +355,55 @@ body{
     background: transparent;
     color: white;
 }
+.trust{
+    padding: 25px 0 35px;
+    background: white;
+}
+
+.trust h2{
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.logos{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 55px;
+}
+
+.logos img{
+    width: 40px;
+    height: 40px;
+}
+
+.catalog{
+    height: 54px;
+    border: 1px dashed #ddd;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.catalog h3{
+    width: 180px;
+    font-size: 20px;
+}
+
+.catalog input{
+    width: 500px;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    outline: none;
+    font-size: 13px;
+}
+
+.catalog select{
+    width: 160px;
+    border: none;
+    outline: none;
+    margin-left: auto;
+    font-size: 13px;
+}
