@@ -8,7 +8,7 @@ body{
 }
 
 .container{
-    width: 1000px;
+    width: 1200px;
     margin: auto;
 }
 
@@ -126,13 +126,14 @@ body{
 
 .steps{
     display: flex;
+    justify-content: center;
     flex-wrap: wrap;
     align-items: center;
     gap: 25px;
 }
 
 .step{
-    width: 200px;
+    width: 330px;
     height: 55px;
     border: 1px solid #999;
     border-radius: 4px;
@@ -165,4 +166,110 @@ body{
     background: #ff7315;
     color: white;
     font-size: 12px;
+}
+.speed{
+    padding: 55px 0;
+    background: white;
+}
+
+.speed-top{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 35px;
+}
+
+.speed-top h2{
+    font-size: 37px;
+    line-height: 50px;
+    color: #202020;
+}
+
+.speed-top h2 span{
+    color: #ff6b00;
+}
+
+.days b{
+    font-size: 46px;
+    color: #ff6b00;
+    font-weight: normal;
+}
+
+.days span{
+    font-size: 12px;
+    color: #333;
+}
+
+.days button{
+    width: 210px;
+    height: 36px;
+    border: none;
+    border-radius: 4px;
+    background: #ff7417;
+    color: white;
+    margin-top: 18px;
+}
+
+.speed-box{
+    display: flex;
+    justify-content: space-between;
+}
+
+.speed-left{
+    width: 700px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.speed-card{
+    width: 285px;
+    height: 92px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 17px;
+}
+
+.speed-card p{
+    font-size: 12px;
+    line-height: 17px;
+    color: #333;
+}
+
+.speed-card span{
+    color: #ff6b00;
+    font-weight: bold;
+}
+
+.speed-card img{
+    width: 60px;
+    height: 60px;
+}
+
+.review{
+    width: 285px;
+    height: 190px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 18px;
+}
+
+.review h3{
+    font-size: 13px;
+    color: #ff6b00;
+    margin-bottom: 10px;
+}
+
+.review p{
+    font-size: 13px;
+    line-height: 18px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.review img{
+    width: 245px;
+    height: 105px;
 }
