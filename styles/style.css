@@ -407,3 +407,70 @@ body{
     margin-left: auto;
     font-size: 13px;
 }
+.products{
+    padding: 20px 0 60px;
+}
+
+.product-box{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 28px 12px;
+}
+
+.card{
+    width: 289px;
+    height: 250px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.card img{
+    width: 180px;
+    height: 145px;
+    margin-top: 10px;
+}
+
+.card h3{
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.card p{
+    font-size: 11px;
+    color: #999;
+    margin-top: 7px;
+}
+
+.card button{
+    width: 185px;
+    height: 30px;
+    border: none;
+    border-radius: 3px;
+    background: #ff7417;
+    color: white;
+    font-size: 11px;
+    margin-top: 13px;
+}
+
+.product-buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin-top: 30px;
+}
+
+.catalog-btn{
+    width: 125px;
+    height: 32px;
+    border: 1px solid #111;
+    background: white;
+    font-size: 11px;
+}
+
+.product-buttons a{
+    color: #111;
+    font-size: 12px;
+}
