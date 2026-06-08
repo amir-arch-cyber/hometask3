@@ -273,3 +273,85 @@ body{
     width: 245px;
     height: 105px;
 }
+.test{
+    padding: 60px 0;
+    background: white;
+}
+
+.test-box{
+    display: flex;
+    justify-content: space-between;
+}
+
+.test-left{
+    width: 300px;
+}
+
+.test-left h2{
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.test-left p{
+    font-size: 14px;
+    line-height: 15px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.text-bottom{
+    margin-top: 55px;
+    font-weight: 600;
+}
+
+.test-right{
+    width: 700px;
+}
+
+.big-img{
+    width: 700px;
+    height: 155px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.small-box{
+    display: flex;
+    gap: 10px;
+}
+
+.small-img{
+    width: 345px;
+    height: 155px;
+    border-radius: 4px;
+}
+
+.last-img{
+    position: relative;
+}
+
+.count{
+    position: absolute;
+    right: 15px;
+    bottom: 15px;
+    width: 62px;
+    height: 35px;
+    background: rgba(0,0,0,0.8);
+    border-radius: 4px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    color: white;
+    font-size: 14px;
+}
+
+.count button{
+    width: 25px;
+    height: 25px;
+    border: 1px solid white;
+    border-radius: 50%;
+    background: transparent;
+    color: white;
+}
